@@ -2,7 +2,7 @@
   <a href="assets/night.png"><img src="assets/cover.svg" width="100%" alt="Hi, I’m Walifun. Music / Video / VRChat"></a>
 </p>
 
-<p align="center">做 ACG 音乐视频，喜欢拆解编曲，也喜欢在 VRChat 里拍夜景。</p>
+<p align="center">做一些GMV视频，研究各类东西，也喜欢在 VRChat 里拍夜景。</p>
 
 <p align="center">
   <a href="https://github.com/Walifun/Smooth-U"><img src="assets/project.svg" width="100%" alt="Smooth-U · Windows 11 悬浮任务栏与开始菜单"></a>
