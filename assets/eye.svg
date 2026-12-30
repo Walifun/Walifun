@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="28" viewBox="0 0 36 28">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      #eye { transform-origin:21px 14px; animation:blink 5s infinite }
+      #iris { animation:look 5s ease-in-out infinite }
+      @keyframes blink {0%,41%,46%,92%,97%,100%{transform:scaleY(1)} 43.5%,94.5%{transform:scaleY(.08)}}
+      @keyframes look {0%,15%,75%,100%{transform:translateX(0)} 24%,43%{transform:translateX(3px)} 50%,65%{transform:translateX(-3px)}}
+    }
+  </style>
+  <path fill="#142540" d="M36 0H14a14 14 0 0 0 0 28h22Z"/>
+  <g id="eye">
+    <path d="M10 14Q21 0 32 14Q21 28 10 14Z" fill="none" stroke="#66e1ec" stroke-width="1.8"/>
+    <g id="iris"><circle cx="21" cy="14" r="4" fill="#ffb46c"/><circle cx="22" cy="13" r="1.3" fill="white"/></g>
+  </g>
+</svg>
